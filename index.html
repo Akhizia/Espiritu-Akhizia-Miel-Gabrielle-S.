@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhizia Miel Gabrielle Sisperez - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">AE</div>
+        <div class="nav-links">
+            <button class="nav-btn active" data-page="0">HOME</button>
+            <button class="nav-btn" data-page="1">PROJECTS</button>
+            <button class="nav-btn" data-page="2">SKILLS</button>
+            <button class="nav-btn" data-page="3">CONTACTS</button>
+        </div>
+    </nav>
+
+    <section id="home" class="page active">
+        <div class="home-content">
+            <div class="profile-container">
+    <img src="doggy.jpg.avif" class="profile-img"/>
+    <div class="image-placeholder"></div>
+</div>
+            <div class="intro-section">
+                <h1>INTRODUCTION</h1>
+                <div class="name-section">
+                    <div class="greeting">Hi! I'm</div>
+                    <div class="full-name">Akhizia Miel Gabrielle Sisperez</div>
+                </div>
+                <div class="intro-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="page">
+        <div class="projects-container">
+            <h1 class="page-title">PROJECTS</h1>
+            <img src="book.webp" class="project-img"/div>
+            </div>
+            <div class="dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <div class="project-desc">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="page">
+        <div class="skills-container">
+            <div class="skills-left">
+                <h2 class="section-title">SKILLS</h2>
+                <div class="skill-box">
+                    <h3>SCRIPTWRITER</h3>
+                    <ul>
+                        <li>Wrote different stories and series in Wattpad.</li>
+                        <li>Member at Teatro Aliwana (Tinta Department) as a Scriptwriter.</li>
+                        <li>Currently working on another story to be published inside Wattpad app.</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <h3>BUSINESS</h3>
+                    <ul>
+                        <li>Tacos business owner</li>
+                        <li>Coffee business owner 2021–2022</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="skills-right">
+                <h2 class="section-title">EXPERIENCES</h2>
+                <div class="skill-box">
+                    <h3>SOFT SKILLS</h3>
+                    <ul>
+                        <li>Critical Thinking</li>
+                        <li>Problem-Solving</li>
+                        <li>Teamwork</li>
+                        <li>Time Management</li>
+                        <li>Attention to Detail</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <h3>OTHERS</h3>
+                    <ul>    
+                        <li>Modeling (Mutya ng Talisay 2023)</li>
+                        <li>Dancer</li>
+                        <li>Photojournalist (3rd Runner up) 2015–2016</li>
+                    </ul>
+                </div>
+                <button class="contact-btn" data-page="3">CLICK FOR CONTACTS</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="page">
+        <h1 class="page-title">CONTACTS</h1>
+        <div class="contacts-container">
+            <div class="contact-item">
+                <div class="contact-icon">f</div>
+                <div class="contact-text">Akhizia Sisperez Espiritu</div>
+            </div>
+              <div class="contact-item">
+                <div class="contact-icon">♪</div>
+                <div class="contact-text">027akhii</div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">◎</div>
+                <div class="contact-text">espirituakhizia</div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">✉</div>
+                <div class="contact-text">akhiziae@gmail.com</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navBtns = document.querySelectorAll('.nav-btn, .contact-btn');
+            const pages = document.querySelectorAll('.page');
+
+            navBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const pageIndex = this.getAttribute('data-page');
+                    showPage(pageIndex);
+                });
+            });
+
+            function showPage(pageIndex) {
+                pages.forEach((page, index) => {
+                    page.classList.toggle('active', index == pageIndex);
+                });
+                
+                document.querySelectorAll('.nav-btn').forEach((btn, index) => {
+                    btn.classList.toggle('active', index == pageIndex);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
